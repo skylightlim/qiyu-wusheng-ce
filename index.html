@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#1c2d4a">
+<title>器语无声 · 开封府隔空鉴案台</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<!-- 全部依赖随包附在 ./vendor/，断网可用；无需 CDN -->
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body data-state="boot">
+<canvas id="gl"></canvas><div id="vig"></div><canvas id="fx"></canvas><canvas id="drum"></canvas>
+<div id="ui"></div>
+<canvas id="hand"></canvas>
+<div id="load"><p class="cal">器语无声</p></div>
+<script>if (location.protocol === 'file:') document.querySelector('#load').innerHTML = '<p style="font-size:30px;line-height:1.8;text-align:center">请不要直接双击打开。<br>运行 start.sh（Linux / macOS）或 start.bat（Windows），<br>再打开 http://localhost:8080</p>';</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
