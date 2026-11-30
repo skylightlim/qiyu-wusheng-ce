@@ -1,5 +1,10 @@
 # 器语无声 · 开封府隔空鉴案台 —— 第一案《裂盏》CE 体感声控版
 
+**在线玩：https://skylightlim.github.io/qiyu-wusheng-ce/** （电脑上的 Chrome 或 Edge；点「点击启动」并允许摄像头和麦克风。没有摄像头也能用鼠标玩。）
+画面和声音只在你自己的浏览器里处理，不上传、不保存。首次打开要下载约 20MB。
+
+展位请用下面的本地版，断网也能玩。
+
 ## 现场怎么开
 1. 主机装好 **Chrome 或 Edge** 和 **Python 3**（只用来起本地服务器）。
 2. 运行 `start.sh`（Linux / macOS）或双击 `start.bat`（Windows），浏览器会自动打开 `http://localhost:8080`。
